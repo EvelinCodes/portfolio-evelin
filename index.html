@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evelin — Informatics Student, Web Developer, and Creative Designer.">
+  <title>Evelin — Creative Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="navbar">
+    <a class="logo" href="#home">♡ Evelin</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content reveal">
+        <div class="status"><span></span> AVAILABLE FOR CREATIVE PROJECTS</div>
+        <p class="eyebrow">PORTFOLIO</p>
+        <h1>Hi, I’m <em>Evelin</em></h1>
+        <h2>Informatics Student <i>·</i> Web Developer <i>·</i> Creative Designer</h2>
+        <p class="hero-copy">
+          I combine technology, web development, and visual creativity to build digital
+          experiences that feel useful, intentional, and visually memorable.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View My Work <span>↗</span></a>
+          <a class="btn btn-secondary" href="#about">About Me <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="photo-orbit orbit-one"></div>
+        <div class="photo-orbit orbit-two"></div>
+        <div class="photo-card">
+          <img src="foto.jpeg" alt="Evelin personal portrait" class="profile-photo">
+        </div>
+        <div class="floating-chip chip-one">UI / WEB</div>
+        <div class="floating-chip chip-two">VISUAL DESIGN</div>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ABOUT</p>
+        <h2>Technology<br><span>meets creativity.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-intro reveal">
+          <p class="lead">I’m Evelin, a Informatics student who enjoys turning ideas into digital experiences.</p>
+          <p>I’m interested in web development and social media design — two areas where logic and visual storytelling can work together. I enjoy learning new tools, organizing ideas, and creating work that feels clear, functional, and visually engaging.</p>
+        </div>
+        <div class="about-side reveal delay-1">
+          <div class="stat"><strong>02</strong><span>WEb & DESIGN</span></div>
+          <div class="stat"><strong>20+</strong><span>DESIGN PROJECT</span></div>
+          <div class="stat"><strong>100%</strong><span>Ideas to Explore</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SKILLS</p>
+        <h2>What I bring<br><span>to the table.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="card-top"><span>01</span><span class="skill-icon">⌘</span></div>
+          <h3>Web Development</h3>
+          <p>Building responsive websites with a focus on clean structure, usability, and modern visual presentation.</p>
+          <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>GitHub</span></div>
+        </article>
+        <article class="skill-card featured reveal delay-1">
+          <div class="card-top"><span>02</span><span class="skill-icon">✦</span></div>
+          <h3>Social Media Design</h3>
+          <p>Creating visual content that translates ideas into engaging, consistent, and audience-friendly communication.</p>
+          <div class="tag-list"><span>Poster Design</span><span>Social Media</span><span>Visual Content</span></div>
+        </article>
+        <article class="skill-card reveal delay-2">
+          <div class="card-top"><span>03</span><span class="skill-icon">◌</span></div>
+          <h3>Creative Tools</h3>
+          <p>Using accessible creative tools to develop visual concepts, edit content, and bring ideas into finished work.</p>
+          <div class="tag-list"><span>Canva</span><span>CapCut</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section">
+      <div class="section-heading projects-heading reveal">
+        <div>
+          <p class="eyebrow">PROJECT</p>
+          <h2>A collection of<br><span>things I’ve made.</span></h2>
+        </div>
+        <p class="section-caption">Web experiences, social visuals,<br>and creative experiments.</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="filter active" data-filter="all">All <sup>06</sup></button>
+        <button class="filter" data-filter="web">Web Development <sup>03</sup></button>
+        <button class="filter" data-filter="design">Social Media Design <sup>03</sup></button>
+      </div>
+
+      <div class="project-list">
+        <article class="web-project project-item reveal" data-category="web">
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">whiskerandwhimsy.local</div>
+              <span>↗</span>
+            </div>
+            <img src="whisker-whimsy.png" alt="Whisker & Whimsy website preview">
+          </div>
+          <div class="project-info">
+            <div><span class="project-index">01</span><h3>Whisker &amp; Whimsy</h3></div>
+            <p>A playful yet elegant cat café website designed around warm editorial visuals, clear navigation, and a premium café atmosphere.</p>
+            <div class="project-bottom">
+              <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+              <a href="https://drive.google.com/drive/folders/1rdQkxtn9TXm_gYtR1SksRT-1FJ6w5MYv?usp=drive_link" class="text-link">View Project ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="design-work">
+        <div class="subsection-title reveal">
+          <p class="eyebrow">02 / SOCIAL MEDIA DESIGN</p>
+          <h3>Visual stories, <span>made to be seen.</span></h3>
+          <p>Poster designs, event publications, campaigns, and social content. Replace the images below with your actual work.</p>
+        </div>
+        <div class="masonry-gallery">
+          <figure class="gallery-item tall reveal" data-category="design">
+            <img src="poster-1.jpeg" alt="Poster design 1">
+            <figcaption><span>Poster Design</span><strong>01</strong></figcaption>
+          </figure>
+          <figure class="gallery-item square reveal delay-1" data-category="design">
+            <img src="poster-2.png" alt="Poster design 2">
+            <figcaption><span>Feeds Design</span><strong>02</strong></figcaption>
+          </figure>
+          <figure class="gallery-item wide reveal delay-2" data-category="design">
+            <img src="feeds.jpeg" alt="Poster design 3">
+            <figcaption><span>Feeds Design</span><strong>03</strong></figcaption>
+          </figure>
+          <figure class="gallery-item portrait reveal" data-category="design">
+            <img src="social-media-1.jpeg" alt="Social media design 1">
+            <figcaption><span>Poster Design</span><strong>04</strong></figcaption>
+          </figure>
+          <figure class="gallery-item square reveal delay-1" data-category="design">
+            <img src="social-media-2.png" alt="Social media design 2">
+            <figcaption><span>Feeds Design</span><strong>05</strong></figcaption>
+          </figure>
+          <figure class="gallery-item portrait reveal delay-2" data-category="design">
+            <img src="social-media-3.jpeg" alt="Social media design 3">
+            <figcaption><span>Poster Design</span><strong>06</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="experience section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">EXPERIENCE</p>
+        <h2>Learning by<br><span>making &amp; collaborating.</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-number">01</div>
+          <div class="timeline-content">
+            <span>STUDENT ORGANIZATION</span>
+            <h3>Creative &amp; Publication Work</h3>
+            <p>Creating posters, publication materials, and social media content while supporting event communication and organization branding.</p>
+            <div class="timeline-tags"><span>Visual Design</span><span>Publication</span><span>Communication</span></div>
+          </div>
+        </article>
+        <article class="timeline-item reveal delay-1">
+          <div class="timeline-number">02</div>
+          <div class="timeline-content">
+            <span>EVENT COLLABORATION</span>
+            <h3>Visual Concepts &amp; Team Projects</h3>
+            <p>Developing visual concepts for events, translating ideas into content, and working collaboratively to keep creative output organized and consistent.</p>
+            <div class="timeline-tags"><span>Creative Direction</span><span>Teamwork</span><span>Content</span></div>
+          </div>
+        </article>
+        <article class="timeline-item reveal delay-2">
+          <div class="timeline-number">03</div>
+          <div class="timeline-content">
+            <span>INFORMATICS PROJECTS</span>
+            <h3>From Idea to Interface</h3>
+            <p>Applying Informatics knowledge to website projects and digital concepts, balancing functionality with a strong visual experience.</p>
+            <div class="timeline-tags"><span>Web Development</span><span>UI Thinking</span><span>Problem Solving</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="contact-card reveal">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Let’s make<br><em>something beautiful.</em></h2>
+        <p>Have an idea, a project, or simply want to connect? I’d love to hear from you.</p>
+        <a href="mailto:evelin@example.com" class="btn btn-primary">Get In Touch <span>↗</span></a>
+        <div class="contact-links">
+          <a href="https://www.instagram.com/velin.okt?stkn=bmR3bWJ4Y3R1NXhx&utm_source=qr" aria-label="Instagram">Instagram ↗</a>
+          <a href="https://www.linkedin.com/in/evelin-ade-oktalia-41a184296?utm_source=share_via&utm_content=profile&utm_medium=member_ios" aria-label="LinkedIn">LinkedIn ↗</a>
+          <a href="https://github.com/EvelinCodes" aria-label="GitHub">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">♡ Evelin</a>
+    <span>© <span id="year"></span> Evelin. All rights reserved.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
